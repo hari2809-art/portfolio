@@ -230,7 +230,7 @@ export const CERTIFICATIONS: CertificationItem[] = [
     id: 'cda-datamites',
     title: 'Certified Data Analyst (CDA)',
     issuer: 'DataMites',
-    duration: '112 Hours of Intensive Training',
+    duration: '112 Hours Training • Cert No: 99261001850705',
     period: '6 July 2026 – 15 October 2026',
     image: './certificates/cda_datamites_certificate.jpg',
     hasViewer: true
