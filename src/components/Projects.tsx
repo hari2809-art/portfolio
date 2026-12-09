@@ -69,9 +69,9 @@ export const Projects: React.FC = () => {
                     <div>
                       {/* Project Index & Category */}
                       <div className="flex items-center gap-2 mb-2 font-mono text-xs text-accent">
-                        <span>0{index + 1}</span>
+                        <span>{String(index + 1).padStart(2, '0')}</span>
                         <span>/</span>
-                        <span>04</span>
+                        <span>{String(PROJECTS.length).padStart(2, '0')}</span>
                       </div>
 
                       {/* Title */}

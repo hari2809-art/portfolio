@@ -80,10 +80,10 @@ export const ResumeSection: React.FC = () => {
                   <span>Specialization</span>
                 </div>
                 <p className="text-sm font-bold text-light-text dark:text-dark-text">
-                  Data Analyst (CDA - DataMites)
+                  Certified Data Analyst (IABAC)
                 </p>
                 <p className="text-xs text-light-muted dark:text-dark-muted mt-1">
-                  112 Hours Intensive Analytics Program
+                  IABAC Certified • DataMites 112-Hr CDA
                 </p>
               </div>
 

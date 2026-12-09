@@ -5,7 +5,7 @@ export const PERSONAL_INFO = {
   initials: 'HG',
   headline: 'Beyond Data. Into Intelligence.',
   tagline: 'Turning complex data into meaningful insights and building intelligent solutions through technology.',
-  designation: 'Data Analyst | Python, SQL & Power BI | Exploring AI/ML and Data Science',
+  designation: 'Data Analyst | Python, SQL & Power BI | IABAC Certified Data Analyst',
   location: 'Hyderabad, Telangana, India',
   email: 'gurramharinath28@gmail.com',
   github: 'https://github.com/hari2809-art',
@@ -24,6 +24,56 @@ export const PERSONAL_INFO = {
 
 export const PROJECTS: Project[] = [
   {
+    id: 'customer-data-analysis',
+    title: 'Customer Data Analysis',
+    category: 'Business Intelligence',
+    technologies: ['SQL', 'Power BI', 'Data Visualization'],
+    shortDescription: 'Performed Exploratory Data Analysis (EDA) using SQL across 99,457 transactions from 10 Istanbul shopping malls and developed an interactive Power BI dashboard to analyze customer demographics, revenue drivers, and purchasing behavior.',
+    confirmedDetails: [
+      'Analyzed 99,457 transactions across 10 Istanbul shopping malls with 10 SQL queries on gender, age, category, and payment behavior',
+      'Found that Clothing, Shoes, and Technology generate ~95% of 251.5M TL revenue, with Clothing alone contributing ~45%',
+      'Showed female customers represent 59.81% of customers and ~60% of revenue, while the 56+ age group leads revenue at 67.1M TL',
+      'Built a Power BI dashboard with 4 KPI cards, 6 visuals, and 4 filters; Mall of Istanbul and Kanyon drive ~40% of revenue'
+    ],
+    image: './projects/customer-analysis-preview.png',
+    githubUrl: 'https://github.com/hari2809-art/Customer_data_analysis',
+    hasRepository: true,
+    featured: true
+  },
+  {
+    id: 'supply-chain-analysis',
+    title: 'Supply Chain Analysis',
+    category: 'Business Intelligence',
+    technologies: ['Power BI', 'KPI Analysis', 'Data Visualization'],
+    shortDescription: 'Designed a 4-page interactive Power BI dashboard (overview, inventory, suppliers & logistics, quality) tracking 8 KPIs across 100 products, 5 suppliers, and 46K units sold to uncover defect drivers and supplier cost inefficiencies.',
+    confirmedDetails: [
+      'Tracked 8 KPIs across 100 products, 5 suppliers, and 46K units sold (577.60K total revenue)',
+      'Found haircare defect rate ~32% above cosmetics (2.5 vs 1.9) and road transport ~44% above air (2.62 vs 1.82)',
+      'Benchmarked suppliers & carriers: Supplier 4 had highest manufacturing cost (63 vs 42–45) and longest lead time (17.0); Carrier B cost ~52% more than Carrier A',
+      'Added 5 slicers for drill-down and recommended a haircare root-cause review and a supplier cost review'
+    ],
+    image: './projects/supply-chain-preview.png',
+    githubUrl: 'https://github.com/hari2809-art/Supply-chain-project',
+    hasRepository: true,
+    featured: true
+  },
+  {
+    id: 'itunes-music-store-analysis',
+    title: 'iTunes Music Store Analysis',
+    category: 'Data Analytics',
+    technologies: ['MySQL', 'SQL', 'Power BI', 'Data Visualization'],
+    shortDescription: 'Performed SQL-based analysis on MySQL using joins, subqueries, and window functions to answer 6 business questions on revenue by country, genre, customer, artist, and monthly trends (Jan 2017 – Dec 2020), paired with an interactive Power BI dashboard.',
+    confirmedDetails: [
+      'Identified the USA as the top market (1,040 in revenue vs 536 for Canada) and Rock as the top-earning genre',
+      'Built a Power BI dashboard with 4 KPI cards and 5 charts tracking 4,709.43 in revenue across 59 customers and 614 orders',
+      'Engineered multi-table relational SQL queries with window functions and joins for stakeholder reporting'
+    ],
+    image: './projects/itunes-preview.png',
+    githubUrl: 'https://github.com/hari2809-art/Itunes-project',
+    hasRepository: true,
+    featured: true
+  },
+  {
     id: 'zomato-sentiment-analysis',
     title: 'Zomato Sentiment Analysis',
     category: 'Machine Learning',
@@ -36,22 +86,6 @@ export const PROJECTS: Project[] = [
     ],
     image: './projects/zomato-preview.png',
     githubUrl: 'https://github.com/hari2809-art/Zomato-Project',
-    hasRepository: true,
-    featured: true
-  },
-  {
-    id: 'itunes-music-store-analysis',
-    title: 'iTunes Music Store Analysis',
-    category: 'Data Analytics',
-    technologies: ['MySQL', 'SQL', 'Power BI', 'Data Visualization'],
-    shortDescription: 'Performed SQL-based analysis of music store data using joins, subqueries, and window functions. Investigated customer purchasing patterns, revenue distribution, top genres, and high-value customers. Created an interactive Power BI dashboard to communicate business insights.',
-    confirmedDetails: [
-      'Engineered multi-table relational SQL queries with advanced window functions and joins',
-      'Identified top revenue-generating genres, artist catalogues, and geographic sales drivers',
-      'Designed executive Power BI dashboards with custom filters for stakeholder reporting'
-    ],
-    image: './projects/itunes-preview.png',
-    githubUrl: 'https://github.com/hari2809-art/Itunes-project',
     hasRepository: true,
     featured: true
   },
@@ -70,28 +104,6 @@ export const PROJECTS: Project[] = [
     githubUrl: 'https://github.com/hari2809-art/Netflix-Clustering',
     hasRepository: true,
     featured: false
-  },
-  {
-    id: 'customer-data-analysis',
-    title: 'Customer Data Analysis',
-    category: 'Business Intelligence',
-    technologies: ['SQL', 'Power BI', 'Data Visualization'],
-    shortDescription: 'Comprehensive customer intelligence analysis translating transactional purchasing data into strategic business insights using SQL and an executive Power BI dashboard.',
-    fullDescription: [
-      'Performed Exploratory Data Analysis (EDA) using SQL to analyze customer purchasing behaviour, sales trends, and revenue patterns.',
-      'Analyzed customer demographics, including gender and age groups, to identify purchasing patterns and high-performing product categories.',
-      'Developed an interactive Power BI dashboard with KPI cards, charts, and data visualizations to monitor key sales performance indicators.',
-      'Transformed raw customer data into actionable business insights to evaluate revenue performance, identify customer preferences, and support data-driven business decisions.'
-    ],
-    confirmedDetails: [
-      'Performed deep exploratory data analysis (EDA) using advanced SQL queries',
-      'Segmented demographic cohorts across age brackets and gender buying behaviors',
-      'Built interactive Power BI dashboard with KPI cards, dynamic trend lines, and category heatmaps'
-    ],
-    image: './projects/customer-analysis-preview.png',
-    githubUrl: undefined,
-    hasRepository: false, // Repository pending upload
-    featured: true
   }
 ];
 
@@ -118,13 +130,15 @@ export const SKILL_CATEGORIES: SkillCategory[] = [
     skills: [
       { name: 'Power BI' },
       { name: 'Matplotlib' },
-      { name: 'Seaborn' }
+      { name: 'Seaborn' },
+      { name: 'Plotly' }
     ]
   },
   {
     category: 'Databases',
     skills: [
-      { name: 'MySQL' }
+      { name: 'MySQL' },
+      { name: 'SQLite' }
     ]
   },
   {
@@ -148,7 +162,8 @@ export const SKILL_CATEGORIES: SkillCategory[] = [
     skills: [
       { name: 'Git' },
       { name: 'GitHub' },
-      { name: 'Jupyter Notebook' }
+      { name: 'Jupyter Notebook' },
+      { name: 'Streamlit' }
     ]
   }
 ];
@@ -201,6 +216,16 @@ export const EDUCATION_ITEMS: EducationItem[] = [
 ];
 
 export const CERTIFICATIONS: CertificationItem[] = [
+  {
+    id: 'iabac-cda',
+    title: 'Certified Data Analyst',
+    issuer: 'IABAC',
+    duration: 'Effective 03 Dec 2026 • Cert ID: IAB1120180872',
+    period: 'Dec 2026 • Candidate: C9945765011',
+    image: './certificates/iabac_cda_certificate.jpg',
+    hasViewer: true,
+    credentialUrl: 'https://www.iabac.org/verify-certificate'
+  },
   {
     id: 'cda-datamites',
     title: 'Certified Data Analyst (CDA)',

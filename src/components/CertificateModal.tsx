@@ -60,19 +60,32 @@ export const CertificateModal: React.FC<CertificateModalProps> = ({ certificate,
         </div>
 
         {/* Modal Footer */}
-        <div className="px-6 py-3 border-t border-light-border dark:border-dark-border bg-light-bg/50 dark:bg-dark-bg/50 flex items-center justify-between text-xs font-mono text-light-muted dark:text-dark-muted">
+        <div className="px-6 py-3 border-t border-light-border dark:border-dark-border bg-light-bg/50 dark:bg-dark-bg/50 flex flex-wrap items-center justify-between gap-2 text-xs font-mono text-light-muted dark:text-dark-muted">
           <span>Official Verified Credential</span>
-          {certificate.image && (
-            <a
-              href={certificate.image}
-              target="_blank"
-              rel="noopener noreferrer"
-              className="inline-flex items-center gap-1.5 text-accent hover:underline font-medium"
-            >
-              <span>Open Original</span>
-              <ExternalLink size={12} />
-            </a>
-          )}
+          <div className="flex items-center gap-4">
+            {certificate.credentialUrl && (
+              <a
+                href={certificate.credentialUrl}
+                target="_blank"
+                rel="noopener noreferrer"
+                className="inline-flex items-center gap-1.5 text-emerald-600 dark:text-emerald-400 hover:underline font-medium"
+              >
+                <span>Verify Portal</span>
+                <ExternalLink size={12} />
+              </a>
+            )}
+            {certificate.image && (
+              <a
+                href={certificate.image}
+                target="_blank"
+                rel="noopener noreferrer"
+                className="inline-flex items-center gap-1.5 text-accent hover:underline font-medium"
+              >
+                <span>Open Original</span>
+                <ExternalLink size={12} />
+              </a>
+            )}
+          </div>
         </div>
       </div>
     </div>

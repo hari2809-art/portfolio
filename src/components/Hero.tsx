@@ -104,10 +104,10 @@ export const Hero: React.FC = () => {
               </div>
               <div>
                 <span className="block text-2xl font-extrabold text-light-text dark:text-dark-text tracking-tight">
-                  10K+
+                  99K+
                 </span>
                 <span className="text-xs text-light-muted dark:text-dark-muted font-mono">
-                  Records Analyzed
+                  Transactions Analyzed
                 </span>
               </div>
               <div>
